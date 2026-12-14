@@ -1,0 +1,45 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/shipping-md/main/schema/shipping-md.schema.json",
+  "sender": {
+    "name": "Ninebark Tea Co.",
+    "address": { "name": "Ninebark Tea Co.", "line1": "220 Quarry Street, Suite B", "city": "Bellmont", "region": "VT", "postcode": "05099", "country": "United States", "format": "us", "phone": "802-555-0129" }
+  },
+  "currency": "USD",
+  "service": "Ground, 3 to 5 days",
+  "parcel": { "length_cm": 24, "width_cm": 18, "height_cm": 10 },
+  "date": "2026-11-02",
+  "orders": [
+    {
+      "id": "NB-7731",
+      "recipient": { "name": "Priya Ramanathan", "line1": "48 Alder Court", "line2": "Unit 12", "city": "Corvale", "region": "MN", "postcode": "55099", "country": "United States", "format": "us", "phone": "612-555-0187" },
+      "items": [
+        { "sku": "TEA-SMK-50", "name": "Smoked black tea, 50 g tin", "qty": 2, "weight_g": 110, "value": 14 },
+        { "sku": "TEA-MNT-30", "name": "Mountain mint blend, 30 g pouch", "qty": 1, "weight_g": 60, "value": 9 }
+      ]
+    },
+    {
+      "id": "NB-7732",
+      "recipient": { "name": "Desmond Okafor", "company": "Okafor Dental Group", "line1": "9 Harbor View Plaza", "city": "Saltmarsh", "region": "ME", "postcode": "04099", "country": "United States", "format": "us" },
+      "note": "Leave at the front desk.",
+      "items": [{ "sku": "SET-TST-01", "name": "Tasting set, six small tins", "qty": 3, "weight_g": 420, "value": 38 }]
+    },
+    {
+      "id": "NB-7733",
+      "service": "Priority, 2 days",
+      "recipient": { "name": "Lena Whitcombe", "line1": "1500 Juniper Way", "city": "Stillwater Falls", "region": "NY", "postcode": "12099", "country": "United States", "format": "us", "phone": "518-555-0113" },
+      "items": [
+        { "sku": "TEA-SMK-50", "name": "Smoked black tea, 50 g tin", "qty": 1, "weight_g": 110, "value": 14 },
+        { "sku": "POT-CST-01", "name": "Cast iron teapot, 0.9 L", "qty": 1, "weight_g": 1650, "value": 64 }
+      ]
+    },
+    {
+      "id": "NB-7734",
+      "service": "International tracked, 6 to 10 days",
+      "recipient": { "name": "Harriet Penhallow", "line1": "7 Cobbler's Rise", "line2": "Little Oakham", "city": "Thornbury Vale", "postcode": "ZZ1 8HN", "country": "United Kingdom", "format": "uk" },
+      "items": [
+        { "sku": "TEA-MNT-30", "name": "Mountain mint blend, 30 g pouch", "qty": 4, "weight_g": 60, "value": 9, "hs": "0902.30", "origin": "United States" },
+        { "sku": "TEA-SMK-50", "name": "Smoked black tea, 50 g tin", "qty": 2, "weight_g": 110, "value": 14, "hs": "0902.40", "origin": "United States" }
+      ]
+    }
+  ]
+}

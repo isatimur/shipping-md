@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "shipping-md",
+  "owner": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "description": "Give your agent the orders, get packing slips and shipping labels to print. Install via /plugin marketplace add isatimur/shipping-md or npx skills add isatimur/shipping-md.",
+  "plugins": [
+    {
+      "name": "shipping-md",
+      "source": "./",
+      "description": "shipping-md skill: rough notes → JSON → validate → theme previews → one print-ready HTML file.",
+      "homepage": "https://isatimur.github.io/shipping-md/",
+      "license": "MIT",
+      "keywords": ["print", "html", "pdf", "agent-skill"]
+    }
+  ]
+}

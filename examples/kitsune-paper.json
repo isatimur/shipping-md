@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/shipping-md/main/schema/shipping-md.schema.json",
+  "sender": {
+    "name": "狐文具店",
+    "address": { "name": "狐文具店", "line1": "柳町2-8-1", "city": "みなと市", "region": "架空県", "postcode": "100-0099", "country": "日本", "format": "jp" }
+  },
+  "currency": "JPY",
+  "service": "ゆうパケット 追跡あり",
+  "parcel": { "length_cm": 26, "width_cm": 18, "height_cm": 4 },
+  "date": "2026-06-20",
+  "orders": [
+    {
+      "id": "KP-3081",
+      "recipient": { "name": "佐藤 結衣", "line1": "緑ヶ丘4-2-11", "line2": "グリーンハイツ302", "city": "あおぞら市", "region": "架空県", "postcode": "100-0098", "country": "日本", "format": "jp" },
+      "items": [
+        { "sku": "NTB-A5-GRN", "name": "A5 ノート 方眼 緑", "qty": 2, "weight_g": 210, "value": 880 },
+        { "sku": "PEN-FNT-02", "name": "万年筆 ブルーブラック", "qty": 1, "weight_g": 45, "value": 3200 }
+      ]
+    },
+    {
+      "id": "KP-3082",
+      "recipient": { "name": "鈴木 大地", "company": "ひなた設計室", "line1": "本町1-5", "city": "みなと市", "region": "架空県", "postcode": "100-0097", "country": "日本", "format": "jp" },
+      "note": "午前中の配達を希望。",
+      "items": [{ "sku": "NTB-A5-GRN", "name": "A5 ノート 方眼 緑", "qty": 6, "weight_g": 210, "value": 880 }]
+    },
+    {
+      "id": "KP-3083",
+      "recipient": { "name": "Ayumi Kobayashi", "line1": "2-9 Kaede-cho", "city": "Yuzuhara", "region": "Fictional Pref.", "postcode": "100-0096", "country": "日本", "format": "jp" },
+      "items": [
+        { "sku": "INK-BLK-30", "name": "ボトルインク 30 ml 墨色", "qty": 2, "weight_g": 120, "value": 1650 },
+        { "sku": "PEN-FNT-02", "name": "万年筆 ブルーブラック", "qty": 1, "weight_g": 45, "value": 3200 }
+      ]
+    },
+    {
+      "id": "KP-3084",
+      "service": "EMS 国際",
+      "recipient": { "name": "Nora Vasquez", "line1": "315 Cedar Hollow Lane", "city": "Brightwater", "region": "WA", "postcode": "98099", "country": "アメリカ合衆国", "format": "us", "phone": "206-555-0175" },
+      "items": [
+        { "sku": "NTB-A5-GRN", "name": "A5 ノート 方眼 緑", "qty": 3, "weight_g": 210, "value": 880, "hs": "4820.10", "origin": "日本" },
+        { "sku": "INK-BLK-30", "name": "ボトルインク 30 ml 墨色", "qty": 1, "weight_g": 120, "value": 1650, "hs": "3215.11", "origin": "日本" }
+      ]
+    }
+  ]
+}

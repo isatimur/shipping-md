@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Packing slips · 狐文具店</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Stencil+One&amp;family=Barlow+Semi+Condensed:wght@400;500;600;700&amp;display=swap">
+<style>
+@page{size:210mm 297mm;margin:0}
+:root{--pw:210mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#d6d6d0;display:flex;flex-direction:column;align-items:center;gap:28px;padding:32px 16px;min-height:100vh}
+.sheet{position:relative;flex:none;width:var(--pw);height:calc(var(--ph) - .3mm);background:#fff;overflow:hidden;display:grid;grid-template-columns:repeat(var(--cols),1fr);grid-template-rows:repeat(var(--rows),1fr);padding:var(--sp);box-shadow:0 1px 2px rgba(0,0,0,.1),0 14px 36px rgba(0,0,0,.16)}
+.cell{display:flex;align-items:center;justify-content:center;border:.2mm dashed #8c8c86;min-width:0;min-height:0}
+.sheet-single .cell{border:0}
+.label,.page{font-family:var(--body);color:var(--ink);font-size:calc(var(--k) * var(--scale, 1) * 10pt);overflow-wrap:anywhere;overflow:hidden}
+.label{position:relative;flex:none;width:var(--w);height:var(--h);display:flex;flex-direction:column;gap:calc(var(--k)*2.4mm);padding:calc(var(--k)*5mm);background:var(--paper,#fff)}
+.page{position:relative;flex:none;width:var(--w);height:calc(var(--h) - .3mm);display:flex;flex-direction:column;gap:calc(var(--k)*4.6mm);padding:calc(var(--k)*14mm) calc(var(--k)*14mm) calc(var(--k)*11mm);background:var(--paper,#fff);box-shadow:0 1px 2px rgba(0,0,0,.1),0 14px 36px rgba(0,0,0,.16)}
+.fit-box{flex:1 1 auto;min-height:0;overflow:hidden}
+.al{display:block}.al-name{font-weight:700}
+.tel{margin-top:.5em;font-size:.9em}
+.lb-top{flex:none;display:flex;justify-content:space-between;align-items:baseline;gap:.8em;padding-bottom:.5em;border-bottom:.35mm solid var(--line)}
+.lb-brand{font-family:var(--head);font-weight:700;font-size:1.15em;line-height:1.1}
+.lb-service{font-size:.78em;text-align:end;line-height:1.2}
+.lb-from{flex:none;font-size:.76em;line-height:1.3;color:var(--muted)}
+.lb-from .k{font-family:var(--head);font-weight:700;color:var(--ink);letter-spacing:.08em;text-transform:uppercase;margin-inline-end:.5em}
+.lb-to{padding:calc(var(--k)*3mm) calc(var(--k)*3.4mm);border:.5mm solid var(--ink)}
+.lb-h{font-family:var(--head);font-size:.95em;letter-spacing:.1em;text-transform:uppercase;margin-bottom:.5em}
+.lb-to .addr{font-size:1.65em;line-height:1.18;font-style:normal}
+.lb-to .al-name{font-size:1.1em}
+.lb-meta{flex:none;display:grid;grid-template-columns:repeat(3,1fr);border:.35mm solid var(--line)}
+.mc{padding:.45em .6em;min-width:0}.mc+.mc{border-inline-start:.35mm solid var(--line)}
+.mc-k{display:block;font-size:.6em;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.mc-v{display:block;font-size:.92em;font-weight:700;line-height:1.2}
+.lb-code{flex:none;text-align:center}
+.bc{display:block;width:100%;height:calc(var(--k)*18mm)}
+.lb-id{font-family:var(--mono);font-size:1.15em;letter-spacing:.18em;margin-top:.35em}
+.pg-head{flex:none;display:flex;justify-content:space-between;align-items:flex-end;gap:1.4em;padding-bottom:calc(var(--k)*3.2mm);border-bottom:.8mm solid var(--ink)}
+.pg-brand{font-size:.92em;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:.5em}
+.pg-title{font-family:var(--head);font-size:2.4em;line-height:1}
+.pg-code{flex:none;width:calc(var(--k)*58mm)}
+.pg-code .bc{height:calc(var(--k)*11mm)}
+.pg-code .lb-id{font-size:.85em;text-align:center}
+.pg-meta{flex:none;display:grid;grid-template-columns:repeat(4,1fr);gap:.8em;font-size:.92em}
+.pg-addr{flex:none;display:grid;grid-template-columns:1.35fr 1fr;gap:calc(var(--k)*9mm)}
+.ab-h{font-family:var(--head);font-size:.72em;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding-bottom:.35em;margin-bottom:.5em;border-bottom:.3mm solid var(--line)}
+.ab .addr{font-size:1.12em;line-height:1.35;font-style:normal}.ab-from .addr{font-size:.92em;color:var(--muted)}
+.tbl{width:100%;border-collapse:collapse;font-size:.95em}
+.tbl th{font-family:var(--head);font-size:.74em;letter-spacing:.1em;text-transform:uppercase;text-align:start;padding:.55em .6em;border-bottom:.5mm solid var(--ink)}
+.tbl td{padding:.55em .6em;vertical-align:top;border-bottom:.25mm solid var(--line)}
+.tbl .num{text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums}
+.tbl .sku{font-family:var(--mono);font-size:.92em;white-space:nowrap}
+.tbl .tot td{font-weight:700;border-bottom:0;border-top:.5mm solid var(--ink)}
+.chk{width:2.2em}.chk i{display:inline-block;width:1em;height:1em;border:.14em solid currentColor;vertical-align:-.15em}
+.pg-note{flex:none;padding:.35em .9em;border-inline-start:1mm solid var(--accent);font-size:.95em}
+.notice{flex:none;padding:.6em .9em;border:.4mm solid var(--ink);font-size:.9em;line-height:1.4}
+.pg-sum{flex:none;display:flex;justify-content:flex-end;gap:2.4em;font-weight:700}
+.pg-foot{flex:none;display:flex;justify-content:space-between;gap:1em;font-size:.8em;color:var(--muted);padding-top:.7em;border-top:.3mm solid var(--line)}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px}
+.preview .label{box-shadow:0 1px 2px rgba(0,0,0,.1),0 14px 36px rgba(0,0,0,.16)}
+.preview figcaption{font:500 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c;text-align:center}
+.preview figcaption span{color:#5f6368;font-weight:400}
+.previews{display:flex;flex-wrap:wrap;gap:40px;justify-content:center;align-items:flex-start}
+@media print{
+  html,body{width:var(--pw);margin:0;padding:0}
+  body{background:none;padding:0;display:block;min-height:0}
+  .sheet,.page{box-shadow:none;break-after:page;page-break-after:always}
+  .sheet:last-child,.page:last-child{break-after:auto;page-break-after:auto}
+}
+
+.theme-freight{--ink:#0e0e0e;--paper:#ffffff;--muted:#454545;--line:#0e0e0e;--accent:#ffd400;--head:"Saira Stencil One","Impact","Arial Narrow",sans-serif;--body:"Barlow Semi Condensed","Arial Narrow","Hiragino Sans","Noto Sans JP","Noto Naskh Arabic","Geeza Pro",sans-serif;--mono:"Barlow Semi Condensed","Arial Narrow",ui-monospace,monospace}
+.theme-freight .lb-top{background:var(--ink);color:var(--accent);margin:calc(var(--k)*-5mm) calc(var(--k)*-5mm) 0;padding:calc(var(--k)*3.4mm) calc(var(--k)*5mm);border:0}
+.theme-freight .lb-brand{font-size:1.35em;letter-spacing:.03em;text-transform:uppercase}
+.theme-freight .lb-service{color:#fff;font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+.theme-freight .lb-to{border:calc(var(--k)*.9mm) solid var(--ink);position:relative}
+.theme-freight .lb-h{display:inline-block;background:var(--accent);padding:.15em .6em;font-size:1.05em;margin-bottom:.7em}
+.theme-freight .lb-to .addr{font-weight:600;text-transform:uppercase;letter-spacing:.01em}
+.theme-freight .lb-meta{border:calc(var(--k)*.6mm) solid var(--ink)}
+.theme-freight .mc+.mc{border-inline-start:calc(var(--k)*.6mm) solid var(--ink)}
+.theme-freight .mc-k{font-weight:700;color:var(--ink)}
+.theme-freight .lb-id{font-family:var(--head);letter-spacing:.14em}
+.theme-freight .pg-head{background:var(--ink);color:#fff;margin:calc(var(--k)*-14mm) calc(var(--k)*-14mm) 0;padding:calc(var(--k)*9mm) calc(var(--k)*14mm) calc(var(--k)*5mm);border-bottom:calc(var(--k)*2.4mm) solid var(--accent);align-items:center}
+.theme-freight .pg-brand{color:var(--accent);letter-spacing:.14em}
+.theme-freight .pg-title{text-transform:uppercase;letter-spacing:.02em}
+.theme-freight .pg-code{background:#fff;color:var(--ink);padding:.5em .7em .3em}
+.theme-freight .ab-h{color:var(--ink);border-bottom:calc(var(--k)*.8mm) solid var(--ink)}
+.theme-freight .tbl th{background:var(--accent);color:var(--ink);border-bottom:calc(var(--k)*.8mm) solid var(--ink)}
+.theme-freight .tbl td{border-bottom:calc(var(--k)*.3mm) solid var(--ink)}
+.theme-freight .pg-note{background:#fff7c2}
+.theme-freight .pg-foot{color:var(--ink);font-weight:600}
+
+</style>
+</head>
+<body>
+<section class="page theme-freight" data-unit style="--w:210mm;--h:297mm;--k:1.0000;--pw:210mm;--ph:297mm">
+<header class="pg-head"><div><p class="pg-brand" dir="auto">狐文具店</p><h1 class="pg-title">Packing slip</h1></div><div class="pg-code"><div class="lb-code"><svg class="bc" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 121 40" preserveAspectRatio="none" role="img" aria-label="Code 128 barcode" shape-rendering="crispEdges" fill="#000"><rect x="10" y="0" width="2" height="40"/><rect x="13" y="0" width="1" height="40"/><rect x="16" y="0" width="1" height="40"/><rect x="21" y="0" width="1" height="40"/><rect x="23" y="0" width="2" height="40"/><rect x="28" y="0" width="3" height="40"/><rect x="32" y="0" width="3" height="40"/><rect x="36" y="0" width="3" height="40"/><rect x="40" y="0" width="2" height="40"/><rect x="43" y="0" width="1" height="40"/><rect x="46" y="0" width="2" height="40"/><rect x="49" y="0" width="3" height="40"/><rect x="54" y="0" width="1" height="40"/><rect x="56" y="0" width="3" height="40"/><rect x="60" y="0" width="4" height="40"/><rect x="65" y="0" width="2" height="40"/><rect x="68" y="0" width="2" height="40"/><rect x="71" y="0" width="2" height="40"/><rect x="76" y="0" width="1" height="40"/><rect x="79" y="0" width="1" height="40"/><rect x="81" y="0" width="4" height="40"/><rect x="87" y="0" width="2" height="40"/><rect x="93" y="0" width="1" height="40"/><rect x="95" y="0" width="1" height="40"/><rect x="98" y="0" width="2" height="40"/><rect x="103" y="0" width="3" height="40"/><rect x="107" y="0" width="1" height="40"/><rect x="109" y="0" width="2" height="40"/></svg><p class="lb-id" dir="ltr">KP-3081</p></div></div></header>
+<div class="pg-meta"><div class="mc"><span class="mc-k">Order</span><span class="mc-v" dir="auto">KP-3081</span></div><div class="mc"><span class="mc-k">Date</span><span class="mc-v" dir="auto">2026-06-20</span></div><div class="mc"><span class="mc-k">Service</span><span class="mc-v" dir="auto">ゆうパケット 追跡あり</span></div><div class="mc"><span class="mc-k">Parcel</span><span class="mc-v" dir="auto">26 × 18 × 4 cm</span></div></div><div class="pg-addr"><div class="ab"><p class="ab-h">Ship to</p><address class="addr" dir="ltr"><span class="al al-post">〒100-0098</span><span class="al al-line">架空県 あおぞら市 緑ヶ丘4-2-11</span><span class="al al-line">グリーンハイツ302</span><span class="al al-name">佐藤 結衣 様</span><span class="al al-country">日本</span></address></div><div class="ab ab-from"><p class="ab-h">From</p><address class="addr" dir="ltr"><span class="al al-post">〒100-0099</span><span class="al al-line">架空県 みなと市 柳町2-8-1</span><span class="al al-name">狐文具店 様</span><span class="al al-country">日本</span></address></div></div>
+<div class="fit-box"><table class="tbl"><thead><tr><th class="chk"></th><th>SKU</th><th>Item</th><th class="num">Qty</th><th class="num">Weight</th></tr></thead><tbody><tr><td class="chk"><i></i></td><td class="sku" dir="ltr">NTB-A5-GRN</td><td dir="auto">A5 ノート 方眼 緑</td><td class="num">2</td><td class="num">420 g</td></tr><tr><td class="chk"><i></i></td><td class="sku" dir="ltr">PEN-FNT-02</td><td dir="auto">万年筆 ブルーブラック</td><td class="num">1</td><td class="num">45 g</td></tr></tbody></table></div>
+<div class="pg-sum"><span>3 items</span><span>465 g</span></div>
+<footer class="pg-foot"><span>Packed by ____________________</span><span>Checked by ____________________</span></footer>
+</section>
+<section class="page theme-freight" data-unit style="--w:210mm;--h:297mm;--k:1.0000;--pw:210mm;--ph:297mm">
+<header class="pg-head"><div><p class="pg-brand" dir="auto">狐文具店</p><h1 class="pg-title">Packing slip</h1></div><div class="pg-code"><div class="lb-code"><svg class="bc" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 121 40" preserveAspectRatio="none" role="img" aria-label="Code 128 barcode" shape-rendering="crispEdges" fill="#000"><rect x="10" y="0" width="2" height="40"/><rect x="13" y="0" width="1" height="40"/><rect x="16" y="0" width="1" height="40"/><rect x="21" y="0" width="1" height="40"/><rect x="23" y="0" width="2" height="40"/><rect x="28" y="0" width="3" height="40"/><rect x="32" y="0" width="3" height="40"/><rect x="36" y="0" width="3" height="40"/><rect x="40" y="0" width="2" height="40"/><rect x="43" y="0" width="1" height="40"/><rect x="46" y="0" width="2" height="40"/><rect x="49" y="0" width="3" height="40"/><rect x="54" y="0" width="1" height="40"/><rect x="56" y="0" width="3" height="40"/><rect x="60" y="0" width="4" height="40"/><rect x="65" y="0" width="2" height="40"/><rect x="68" y="0" width="2" height="40"/><rect x="71" y="0" width="2" height="40"/><rect x="76" y="0" width="1" height="40"/><rect x="79" y="0" width="1" height="40"/><rect x="82" y="0" width="4" height="40"/><rect x="87" y="0" width="1" height="40"/><rect x="90" y="0" width="4" height="40"/><rect x="95" y="0" width="1" height="40"/><rect x="98" y="0" width="2" height="40"/><rect x="103" y="0" width="3" height="40"/><rect x="107" y="0" width="1" height="40"/><rect x="109" y="0" width="2" height="40"/></svg><p class="lb-id" dir="ltr">KP-3082</p></div></div></header>
+<div class="pg-meta"><div class="mc"><span class="mc-k">Order</span><span class="mc-v" dir="auto">KP-3082</span></div><div class="mc"><span class="mc-k">Date</span><span class="mc-v" dir="auto">2026-06-20</span></div><div class="mc"><span class="mc-k">Service</span><span class="mc-v" dir="auto">ゆうパケット 追跡あり</span></div><div class="mc"><span class="mc-k">Parcel</span><span class="mc-v" dir="auto">26 × 18 × 4 cm</span></div></div><div class="pg-addr"><div class="ab"><p class="ab-h">Ship to</p><address class="addr" dir="ltr"><span class="al al-post">〒100-0097</span><span class="al al-line">架空県 みなと市 本町1-5</span><span class="al al-line">ひなた設計室</span><span class="al al-name">鈴木 大地 様</span><span class="al al-country">日本</span></address></div><div class="ab ab-from"><p class="ab-h">From</p><address class="addr" dir="ltr"><span class="al al-post">〒100-0099</span><span class="al al-line">架空県 みなと市 柳町2-8-1</span><span class="al al-name">狐文具店 様</span><span class="al al-country">日本</span></address></div></div>
+<div class="fit-box"><table class="tbl"><thead><tr><th class="chk"></th><th>SKU</th><th>Item</th><th class="num">Qty</th><th class="num">Weight</th></tr></thead><tbody><tr><td class="chk"><i></i></td><td class="sku" dir="ltr">NTB-A5-GRN</td><td dir="auto">A5 ノート 方眼 緑</td><td class="num">6</td><td class="num">1.26 kg</td></tr></tbody></table></div>
+<div class="pg-sum"><span>6 items</span><span>1.26 kg</span></div><p class="pg-note" dir="auto">午前中の配達を希望。</p>
+<footer class="pg-foot"><span>Packed by ____________________</span><span>Checked by ____________________</span></footer>
+</section>
+<section class="page theme-freight" data-unit style="--w:210mm;--h:297mm;--k:1.0000;--pw:210mm;--ph:297mm">
+<header class="pg-head"><div><p class="pg-brand" dir="auto">狐文具店</p><h1 class="pg-title">Packing slip</h1></div><div class="pg-code"><div class="lb-code"><svg class="bc" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 121 40" preserveAspectRatio="none" role="img" aria-label="Code 128 barcode" shape-rendering="crispEdges" fill="#000"><rect x="10" y="0" width="2" height="40"/><rect x="13" y="0" width="1" height="40"/><rect x="16" y="0" width="1" height="40"/><rect x="21" y="0" width="1" height="40"/><rect x="23" y="0" width="2" height="40"/><rect x="28" y="0" width="3" height="40"/><rect x="32" y="0" width="3" height="40"/><rect x="36" y="0" width="3" height="40"/><rect x="40" y="0" width="2" height="40"/><rect x="43" y="0" width="1" height="40"/><rect x="46" y="0" width="2" height="40"/><rect x="49" y="0" width="3" height="40"/><rect x="54" y="0" width="1" height="40"/><rect x="56" y="0" width="3" height="40"/><rect x="60" y="0" width="4" height="40"/><rect x="65" y="0" width="2" height="40"/><rect x="68" y="0" width="2" height="40"/><rect x="71" y="0" width="2" height="40"/><rect x="76" y="0" width="1" height="40"/><rect x="78" y="0" width="4" height="40"/><rect x="84" y="0" width="1" height="40"/><rect x="87" y="0" width="2" height="40"/><rect x="90" y="0" width="4" height="40"/><rect x="95" y="0" width="2" height="40"/><rect x="98" y="0" width="2" height="40"/><rect x="103" y="0" width="3" height="40"/><rect x="107" y="0" width="1" height="40"/><rect x="109" y="0" width="2" height="40"/></svg><p class="lb-id" dir="ltr">KP-3083</p></div></div></header>
+<div class="pg-meta"><div class="mc"><span class="mc-k">Order</span><span class="mc-v" dir="auto">KP-3083</span></div><div class="mc"><span class="mc-k">Date</span><span class="mc-v" dir="auto">2026-06-20</span></div><div class="mc"><span class="mc-k">Service</span><span class="mc-v" dir="auto">ゆうパケット 追跡あり</span></div><div class="mc"><span class="mc-k">Parcel</span><span class="mc-v" dir="auto">26 × 18 × 4 cm</span></div></div><div class="pg-addr"><div class="ab"><p class="ab-h">Ship to</p><address class="addr" dir="ltr"><span class="al al-post">〒100-0096</span><span class="al al-line">Fictional Pref. Yuzuhara 2-9 Kaede-cho</span><span class="al al-name">Ayumi Kobayashi</span><span class="al al-country">日本</span></address></div><div class="ab ab-from"><p class="ab-h">From</p><address class="addr" dir="ltr"><span class="al al-post">〒100-0099</span><span class="al al-line">架空県 みなと市 柳町2-8-1</span><span class="al al-name">狐文具店 様</span><span class="al al-country">日本</span></address></div></div>
+<div class="fit-box"><table class="tbl"><thead><tr><th class="chk"></th><th>SKU</th><th>Item</th><th class="num">Qty</th><th class="num">Weight</th></tr></thead><tbody><tr><td class="chk"><i></i></td><td class="sku" dir="ltr">INK-BLK-30</td><td dir="auto">ボトルインク 30 ml 墨色</td><td class="num">2</td><td class="num">240 g</td></tr><tr><td class="chk"><i></i></td><td class="sku" dir="ltr">PEN-FNT-02</td><td dir="auto">万年筆 ブルーブラック</td><td class="num">1</td><td class="num">45 g</td></tr></tbody></table></div>
+<div class="pg-sum"><span>3 items</span><span>285 g</span></div>
+<footer class="pg-foot"><span>Packed by ____________________</span><span>Checked by ____________________</span></footer>
+</section>
+<section class="page theme-freight" data-unit style="--w:210mm;--h:297mm;--k:1.0000;--pw:210mm;--ph:297mm">
+<header class="pg-head"><div><p class="pg-brand" dir="auto">狐文具店</p><h1 class="pg-title">Packing slip</h1></div><div class="pg-code"><div class="lb-code"><svg class="bc" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 121 40" preserveAspectRatio="none" role="img" aria-label="Code 128 barcode" shape-rendering="crispEdges" fill="#000"><rect x="10" y="0" width="2" height="40"/><rect x="13" y="0" width="1" height="40"/><rect x="16" y="0" width="1" height="40"/><rect x="21" y="0" width="1" height="40"/><rect x="23" y="0" width="2" height="40"/><rect x="28" y="0" width="3" height="40"/><rect x="32" y="0" width="3" height="40"/><rect x="36" y="0" width="3" height="40"/><rect x="40" y="0" width="2" height="40"/><rect x="43" y="0" width="1" height="40"/><rect x="46" y="0" width="2" height="40"/><rect x="49" y="0" width="3" height="40"/><rect x="54" y="0" width="1" height="40"/><rect x="56" y="0" width="3" height="40"/><rect x="60" y="0" width="4" height="40"/><rect x="65" y="0" width="2" height="40"/><rect x="68" y="0" width="2" height="40"/><rect x="71" y="0" width="2" height="40"/><rect x="76" y="0" width="1" height="40"/><rect x="79" y="0" width="4" height="40"/><rect x="84" y="0" width="1" height="40"/><rect x="87" y="0" width="1" height="40"/><rect x="89" y="0" width="4" height="40"/><rect x="96" y="0" width="1" height="40"/><rect x="98" y="0" width="2" height="40"/><rect x="103" y="0" width="3" height="40"/><rect x="107" y="0" width="1" height="40"/><rect x="109" y="0" width="2" height="40"/></svg><p class="lb-id" dir="ltr">KP-3084</p></div></div></header>
+<div class="pg-meta"><div class="mc"><span class="mc-k">Order</span><span class="mc-v" dir="auto">KP-3084</span></div><div class="mc"><span class="mc-k">Date</span><span class="mc-v" dir="auto">2026-06-20</span></div><div class="mc"><span class="mc-k">Service</span><span class="mc-v" dir="auto">EMS 国際</span></div><div class="mc"><span class="mc-k">Parcel</span><span class="mc-v" dir="auto">26 × 18 × 4 cm</span></div></div><div class="pg-addr"><div class="ab"><p class="ab-h">Ship to</p><address class="addr" dir="ltr"><span class="al al-name">Nora Vasquez</span><span class="al al-line">315 Cedar Hollow Lane</span><span class="al al-city">Brightwater, WA 98099</span><span class="al al-country">アメリカ合衆国</span></address><p class="tel" dir="ltr">206-555-0175</p></div><div class="ab ab-from"><p class="ab-h">From</p><address class="addr" dir="ltr"><span class="al al-post">〒100-0099</span><span class="al al-line">架空県 みなと市 柳町2-8-1</span><span class="al al-name">狐文具店 様</span><span class="al al-country">日本</span></address></div></div>
+<div class="fit-box"><table class="tbl"><thead><tr><th class="chk"></th><th>SKU</th><th>Item</th><th class="num">Qty</th><th class="num">Weight</th></tr></thead><tbody><tr><td class="chk"><i></i></td><td class="sku" dir="ltr">NTB-A5-GRN</td><td dir="auto">A5 ノート 方眼 緑</td><td class="num">3</td><td class="num">630 g</td></tr><tr><td class="chk"><i></i></td><td class="sku" dir="ltr">INK-BLK-30</td><td dir="auto">ボトルインク 30 ml 墨色</td><td class="num">1</td><td class="num">120 g</td></tr></tbody></table></div>
+<div class="pg-sum"><span>4 items</span><span>750 g</span></div>
+<footer class="pg-foot"><span>Packed by ____________________</span><span>Checked by ____________________</span></footer>
+</section>
+<script>(function(){function over(r){return r&&(r.scrollHeight>r.clientHeight+1||r.scrollWidth>r.clientWidth+1)}function fit(){var bad=0,min=1;document.querySelectorAll('[data-unit]').forEach(function(u){var r=u.querySelector('.fit-box');var s=1;u.style.setProperty('--scale','1');while(over(r)&&s>0.4){s=Math.round((s-0.03)*100)/100;u.style.setProperty('--scale',String(s));}u.setAttribute('data-scale',String(s));if(s<min)min=s;if(over(r))bad++;});document.documentElement.setAttribute('data-fit',bad?'overflow':'ok');document.documentElement.setAttribute('data-min-scale',String(min));}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shipping · Give your agent the orders, get packing slips and shipping labels to print.</title>
+<meta name="description" content="Give your agent the orders, get packing slips and shipping labels to print. An open-source agent skill and zero-dependency Node CLI.">
+<link rel="canonical" href="https://isatimur.github.io/shipping-md/">
+<meta name="theme-color" content="#101010">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Shipping">
+<meta property="og:description" content="Give your agent the orders, get packing slips and shipping labels to print.">
+<meta property="og:url" content="https://isatimur.github.io/shipping-md/">
+<meta property="og:image" content="https://isatimur.github.io/shipping-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Shipping: SHIP IT in yellow stencil letters beside a printed shipping label and packing slip.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Stencil+One&amp;family=Barlow+Semi+Condensed:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="Shipping home">Shipping</a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="https://github.com/isatimur/shipping-md">Source</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1>Ship it.</h1>
+        <p class="lede">Give your agent the orders, get packing slips and shipping labels to print.</p>
+        <p class="sub">An open-source agent skill and zero-dependency CLI. Code 128 barcodes, addresses in local order, five themes.</p>
+        <div class="cta">
+          <a class="btn" href="#install">Get started</a>
+          <a class="btn btn-quiet" href="https://github.com/isatimur/shipping-md">Read the source</a>
+        </div>
+        <p class="one-liner"><code>npx github:isatimur/shipping-md render orders.json</code></p>
+      </div>
+      <div class="hero-art">
+        <div class="box" aria-hidden="true"></div>
+        <div class="tape" aria-hidden="true"></div>
+        <a class="piece slip" href="examples/fernhill-ceramics-freight-slips.html"><img src="shots/slip.jpg" width="1588" height="2244" alt="A packing slip in the freight theme: order number and barcode in a black header, ship-to and from blocks, and a table of items with check boxes"></a>
+        <a class="piece label-a" href="examples/fernhill-ceramics-freight-labels.html"><img src="shots/label-freight.jpg" width="768" height="1154" alt="A 4 by 6 inch shipping label in the freight theme: a black band, a boxed ship-to address and a Code 128 barcode"></a>
+        <a class="piece label-b" href="examples/lindenhof-spielwaren-freight-labels.html"><img src="shots/label-de.jpg" width="768" height="1154" alt="A shipping label with a German address, postcode before city, and a Code 128 barcode"></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="what-title">
+    <div class="wrap">
+      <h2 id="what-title">What it does</h2>
+      <ul class="facts">
+        <li><b>Orders in.</b> Your agent writes one JSON file: the shop, the orders, the items.</li>
+        <li><b>Four documents out.</b> Labels, packing slips, a customs summary and a pick list.</li>
+        <li><b>Barcodes that scan.</b> Code 128, drawn in SVG, checked by a decode test.</li>
+        <li><b>Addresses in local order.</b> US, UK, DE, JP and Arabic right to left.</li>
+        <li><b>No dependencies.</b> One Node script. Playwright is optional, for PDF.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <h2 id="how-title">How it works</h2>
+      <blockquote class="ask">“Here are today’s five orders. Print the labels four to a sheet, a packing slip for each, and the pick list.”</blockquote>
+      <ol class="steps">
+        <li><b>Tell the agent</b> Paste the orders, or point to a file. It asks only for what is missing, such as a parcel size.</li>
+        <li><b>It checks and renders</b> It writes the JSON, validates it, and renders each document in the theme you pick.</li>
+        <li><b>You print</b> Open the HTML file and print. Labels fit 4 x 6 in, A4 or Letter sheets, two or four up.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="docs-title">
+    <div class="wrap">
+      <h2 id="docs-title">Everything for the packing bench</h2>
+      <p class="section-lede">Every image on this page is real output from the engine. Open one to see the page itself.</p>
+      <div class="docs">
+        <figure>
+          <a href="examples/fernhill-ceramics-freight-labels.html"><img src="shots/label-freight.jpg" width="768" height="1154" loading="lazy" alt="A 4 by 6 inch label for a US order with a boxed ship-to address and barcode"></a>
+          <figcaption><b>Labels</b> 4 x 6 in, or 2 or 4 up on A4 and Letter.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/fernhill-ceramics-freight-slips.html"><img src="shots/slip.jpg" width="1588" height="2244" loading="lazy" alt="A packing slip listing two items with check boxes, quantities and weights"></a>
+          <figcaption><b>Packing slips</b> One per order, with the packer’s note.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/fernhill-ceramics-freight-customs.html"><img src="shots/customs.jpg" width="1588" height="2244" loading="lazy" alt="A customs summary page with HS codes, country of origin, unit values and a total, under a notice that it is not an official form"></a>
+          <figcaption><b>Customs summary</b> HS codes and values. Informational, not an official form.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/fernhill-ceramics-freight-picklist.html"><img src="shots/picklist.jpg" width="1588" height="2244" loading="lazy" alt="A pick list that adds up each SKU across all orders"></a>
+          <figcaption><b>Pick list</b> Every SKU added up across the orders.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="themes" class="light" aria-labelledby="themes-title">
+    <div class="wrap">
+      <h2 id="themes-title">Five themes</h2>
+      <p class="section-lede">Each theme has its own type and layout, not just a new colour. They style the labels, slips, summary and pick list alike.</p>
+      <div class="themes">
+        <figure>
+          <a href="examples/fernhill-ceramics-freight-labels.html"><img src="shots/label-freight.jpg" width="768" height="1154" loading="lazy" alt="Freight theme: black band, safety yellow tag, heavy condensed capitals"></a>
+          <figcaption><b>freight</b> Warehouse stencil.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/fernhill-ceramics-kraft-labels.html"><img src="shots/label-kraft.jpg" width="768" height="1154" loading="lazy" alt="Kraft theme: typewriter text on brown paper with a red rubber stamp heading"></a>
+          <figcaption><b>kraft</b> Typewriter on brown paper.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/fernhill-ceramics-airmail-labels.html"><img src="shots/label-airmail.jpg" width="768" height="1154" loading="lazy" alt="Airmail theme: red and blue striped border, a serif address and spaced capitals"></a>
+          <figcaption><b>airmail</b> Striped border, serif address.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/fernhill-ceramics-thermal-labels.html"><img src="shots/label-thermal.jpg" width="768" height="1154" loading="lazy" alt="Thermal theme: monospace capitals and dashed rules in plain black"></a>
+          <figcaption><b>thermal</b> Monospace, dashed rules.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/fernhill-ceramics-harbour-labels.html"><img src="shots/label-harbour.jpg" width="768" height="1154" loading="lazy" alt="Harbour theme: navy text, a teal rule and rounded corners"></a>
+          <figcaption><b>harbour</b> Navy, teal, rounded.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="local-title">
+    <div class="wrap">
+      <h2 id="local-title">Addresses in local order</h2>
+      <p class="section-lede">Set <code>format</code> to <code>us</code>, <code>uk</code>, <code>de</code>, <code>jp</code> or <code>ar</code>. The same fields come out the way each country writes them.</p>
+      <div class="locals">
+        <figure>
+          <a href="examples/lindenhof-spielwaren-freight-labels.html"><img src="shots/label-de.jpg" width="768" height="1154" loading="lazy" alt="German address: street, then postcode and city"></a>
+          <figcaption><b>de</b> Postcode before city.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/kitsune-paper-freight-labels.html"><img src="shots/label-jp.jpg" width="768" height="1154" loading="lazy" alt="Japanese address: postcode mark first, then prefecture, city and street, then the name with the honorific"></a>
+          <figcaption><b>jp</b> Largest unit first.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/nakhlat-aya-freight-labels.html"><img src="shots/label-ar.jpg" width="768" height="1154" loading="lazy" alt="Arabic address set right to left"></a>
+          <figcaption><b>ar</b> Right to left.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="install" aria-labelledby="install-title">
+    <div class="wrap">
+      <h2 id="install-title">Install</h2>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre><code>/plugin marketplace add isatimur/shipping-md
+/plugin install shipping-md@shipping-md</code></pre>
+        </div>
+        <div>
+          <h3>Any agent, via skills.sh</h3>
+          <pre><code>npx skills add isatimur/shipping-md</code></pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre><code>npx github:isatimur/shipping-md render orders.json --doc labels --paper a4 --up 4</code></pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. Nothing else to install.</p>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="ex-title">
+    <div class="wrap">
+      <h2 id="ex-title">Examples</h2>
+      <p class="section-lede">Five invented shops. Each page opens the real output.</p>
+      <ul class="exlist">
+        <li><b>Fernhill Ceramics</b><span>UK shop, four address formats</span><a href="examples/fernhill-ceramics-freight-labels.html">Labels</a><a href="examples/fernhill-ceramics-freight-slips.html">Slips</a><a href="examples/fernhill-ceramics-freight-customs.html">Customs</a></li>
+        <li><b>Ninebark Tea Co.</b><span>US shop, one parcel abroad</span><a href="examples/ninebark-tea-freight-labels.html">Labels</a><a href="examples/ninebark-tea-freight-slips.html">Slips</a><a href="examples/ninebark-tea-freight-picklist.html">Pick list</a></li>
+        <li><b>Lindenhof Spielwaren</b><span>German shop, German text</span><a href="examples/lindenhof-spielwaren-freight-labels.html">Labels</a><a href="examples/lindenhof-spielwaren-freight-slips.html">Slips</a><a href="examples/lindenhof-spielwaren-freight-customs.html">Customs</a></li>
+        <li><b>Kitsune Paper</b><span>Japanese shop, Japanese text</span><a href="examples/kitsune-paper-freight-labels.html">Labels</a><a href="examples/kitsune-paper-freight-slips.html">Slips</a><a href="examples/kitsune-paper-freight-customs.html">Customs</a></li>
+        <li><b>Nakhlat Aya</b><span>Arabic shop, right to left</span><a href="examples/nakhlat-aya-freight-labels.html">Labels</a><a href="examples/nakhlat-aya-freight-slips.html">Slips</a><a href="examples/nakhlat-aya-freight-picklist.html">Pick list</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p class="wordmark">Shipping</p>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/shipping-md">Source on GitHub</a>.</p>
+    <p>More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,42 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/shipping-md/main/schema/shipping-md.schema.json",
+  "sender": {
+    "name": "Lindenhof Spielwaren",
+    "address": { "name": "Lindenhof Spielwaren", "line1": "Werkstattgasse 6", "city": "Eichenbach", "postcode": "99099", "country": "Deutschland", "format": "de" }
+  },
+  "currency": "EUR",
+  "service": "Paket, 2 bis 3 Werktage",
+  "parcel": { "length_cm": 30, "width_cm": 24, "height_cm": 12 },
+  "date": "2026-10-08",
+  "orders": [
+    {
+      "id": "LH-5120",
+      "recipient": { "name": "Greta Wiesenthal", "line1": "Birkenweg 23", "city": "Alsfeld-Neu", "postcode": "88099", "country": "Deutschland", "format": "de" },
+      "items": [
+        { "sku": "HLZ-ZUG-01", "name": "Holzzug mit Wagen", "qty": 1, "weight_g": 780, "value": 34.9 },
+        { "sku": "HLZ-BLK-24", "name": "Bauklötze, 24 Stück", "qty": 1, "weight_g": 1100, "value": 29.5 }
+      ]
+    },
+    {
+      "id": "LH-5121",
+      "recipient": { "name": "Matthias Kleefeld", "company": "Kita Sonnenhügel", "line1": "Am Anger 2", "city": "Rosenau", "postcode": "77099", "country": "Deutschland", "format": "de" },
+      "note": "Rechnung liegt bei. Bitte vor 12 Uhr zustellen.",
+      "items": [{ "sku": "HLZ-BLK-24", "name": "Bauklötze, 24 Stück", "qty": 4, "weight_g": 1100, "value": 29.5 }]
+    },
+    {
+      "id": "LH-5122",
+      "service": "Express international, 3 bis 5 Tage",
+      "recipient": { "name": "Ruth Calloway", "line1": "14 Foxglove Terrace", "city": "Dunmere", "postcode": "ZZ3 6PF", "country": "United Kingdom", "format": "uk" },
+      "items": [
+        { "sku": "HLZ-ZUG-01", "name": "Wooden train with wagon", "qty": 1, "weight_g": 780, "value": 34.9, "hs": "9503.00", "origin": "Deutschland" },
+        { "sku": "PUZ-WLD-12", "name": "Forest puzzle, 48 pieces", "qty": 2, "weight_g": 340, "value": 15.9, "hs": "9503.00", "origin": "Deutschland" }
+      ]
+    },
+    {
+      "id": "LH-5123",
+      "service": "Express international, 4 bis 7 Tage",
+      "recipient": { "name": "Tomas Ferreira", "line1": "902 Maple Ridge Road", "city": "Kingsford", "region": "OH", "postcode": "44099", "country": "United States", "format": "us", "phone": "216-555-0152" },
+      "items": [{ "sku": "PUZ-WLD-12", "name": "Forest puzzle, 48 pieces", "qty": 3, "weight_g": 340, "value": 15.9, "hs": "9503.00", "origin": "Deutschland" }]
+    }
+  ]
+}

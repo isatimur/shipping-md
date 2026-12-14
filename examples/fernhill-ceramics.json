@@ -1,0 +1,52 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/shipping-md/main/schema/shipping-md.schema.json",
+  "sender": {
+    "name": "Fernhill Ceramics",
+    "address": { "name": "Fernhill Ceramics", "line1": "Unit 4, Mill Lane Yard", "city": "Hollowfield", "postcode": "ZZ4 2QA", "country": "United Kingdom", "format": "uk", "phone": "07700 900 114" }
+  },
+  "currency": "GBP",
+  "service": "Tracked 48, 2 to 3 days",
+  "parcel": { "length_cm": 28, "width_cm": 22, "height_cm": 14 },
+  "date": "2026-03-14",
+  "orders": [
+    {
+      "id": "FH-20418",
+      "recipient": { "name": "Imogen Aldridge", "line1": "12 Wren Close", "line2": "Ashby Green", "city": "Marlbury", "postcode": "ZZ9 3LT", "country": "United Kingdom", "format": "uk", "phone": "07700 900 231" },
+      "items": [
+        { "sku": "MUG-SLT-01", "name": "Stoneware mug, salt glaze", "qty": 2, "weight_g": 380, "value": 18 },
+        { "sku": "BWL-OAT-02", "name": "Oat bowl, speckled white", "qty": 1, "weight_g": 450, "value": 22 }
+      ]
+    },
+    {
+      "id": "FH-20419",
+      "service": "Tracked 24, next day",
+      "recipient": { "name": "Callum Draycott", "company": "Draycott & Pell Studio", "line1": "Flat 3, 88 Tanner Row", "city": "Easterby", "postcode": "ZZ2 7RD", "country": "United Kingdom", "format": "uk" },
+      "note": "Gift. Wrap in brown paper, no price slip.",
+      "items": [{ "sku": "VAS-INK-05", "name": "Bud vase, ink blue", "qty": 3, "weight_g": 290, "value": 26 }]
+    },
+    {
+      "id": "FH-20420",
+      "service": "International tracked, 5 to 8 days",
+      "recipient": { "name": "Marguerite Holloway", "line1": "1450 Larkspur Avenue, Apt 6", "city": "Portwell", "region": "OR", "postcode": "97099", "country": "United States", "format": "us", "phone": "503-555-0166" },
+      "items": [
+        { "sku": "PLT-DIN-03", "name": "Dinner plate, speckled white", "qty": 4, "weight_g": 620, "value": 24, "hs": "6912.00", "origin": "United Kingdom" },
+        { "sku": "MUG-SLT-01", "name": "Stoneware mug, salt glaze", "qty": 2, "weight_g": 380, "value": 18, "hs": "6912.00", "origin": "United Kingdom" }
+      ]
+    },
+    {
+      "id": "FH-20421",
+      "service": "International tracked, 4 to 6 days",
+      "recipient": { "name": "Jonas Brandvold", "line1": "Lindenallee 17", "line2": "Hinterhaus", "city": "Neustadt am Bach", "postcode": "80099", "country": "Germany", "format": "de" },
+      "items": [{ "sku": "TPT-GRN-07", "name": "Teapot, moss green", "qty": 1, "weight_g": 940, "value": 58, "hs": "6912.00", "origin": "United Kingdom" }]
+    },
+    {
+      "id": "FH-20422",
+      "service": "International tracked, 6 to 9 days",
+      "recipient": { "name": "田中 美咲", "line1": "桜ヶ丘3-14-2", "line2": "メゾン柳 205", "city": "みなと市", "region": "架空県", "postcode": "100-0099", "country": "Japan", "format": "jp" },
+      "items": [
+        { "sku": "CUP-ESP-04", "name": "Espresso cup, charcoal", "qty": 2, "weight_g": 160, "value": 14, "hs": "6912.00", "origin": "United Kingdom" },
+        { "sku": "BWL-OAT-02", "name": "Oat bowl, speckled white", "qty": 2, "weight_g": 450, "value": 22, "hs": "6912.00", "origin": "United Kingdom" }
+      ]
+    }
+  ]
+}

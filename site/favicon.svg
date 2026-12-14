@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Shipping</title>
+  <rect width="64" height="64" rx="10" fill="#ffd400"/>
+  <path d="M12 14h4v36h-4zM20 14h2v36h-2zM26 14h6v36h-6zM36 14h2v36h-2zM42 14h4v36h-4zM50 14h2v36h-2z" fill="#101010"/>
+</svg>

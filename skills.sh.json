@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Shipping",
+      "description": "Give your agent the orders, get packing slips and shipping labels to print.",
+      "skills": ["shipping-md"]
+    }
+  ]
+}

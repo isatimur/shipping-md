@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/shipping-md/main/schema/shipping-md.schema.json",
+  "sender": {
+    "name": "نخلة آية للتمور",
+    "address": { "name": "نخلة آية للتمور", "line1": "شارع الواحة 18", "city": "مدينة الرمال", "postcode": "11099", "country": "الأردن", "format": "ar" }
+  },
+  "currency": "USD",
+  "service": "شحن سريع، من ٣ إلى ٥ أيام",
+  "parcel": { "length_cm": 25, "width_cm": 20, "height_cm": 9 },
+  "date": "2026-09-12",
+  "orders": [
+    {
+      "id": "NA-2201",
+      "recipient": { "name": "ليلى الحمدان", "line1": "شارع الياسمين 7، شقة 4", "city": "مدينة الورود", "postcode": "11098", "country": "الأردن", "format": "ar", "phone": "+962 79 555 0141" },
+      "items": [
+        { "sku": "DT-MJD-500", "name": "تمر مجدول، علبة ٥٠٠ غ", "qty": 2, "weight_g": 560, "value": 14 },
+        { "sku": "DT-SKR-250", "name": "تمر سكري، كيس ٢٥٠ غ", "qty": 1, "weight_g": 280, "value": 7 }
+      ]
+    },
+    {
+      "id": "NA-2202",
+      "recipient": { "name": "يوسف المنصور", "company": "مقهى الزيتون", "line1": "ساحة النخيل 3", "city": "مدينة الرمال", "postcode": "11097", "country": "الأردن", "format": "ar" },
+      "note": "التسليم قبل الظهر من فضلك.",
+      "items": [{ "sku": "DT-MJD-500", "name": "تمر مجدول، علبة ٥٠٠ غ", "qty": 8, "weight_g": 560, "value": 14 }]
+    },
+    {
+      "id": "NA-2203",
+      "recipient": { "name": "هدى الخطيب", "line1": "طريق البساتين 52", "line2": "الطابق الثاني", "city": "قرية الينابيع", "postcode": "11096", "country": "الأردن", "format": "ar" },
+      "items": [
+        { "sku": "DT-SKR-250", "name": "تمر سكري، كيس ٢٥٠ غ", "qty": 3, "weight_g": 280, "value": 7 },
+        { "sku": "DB-NKH-350", "name": "دبس التمر، جرة ٣٥٠ غ", "qty": 2, "weight_g": 520, "value": 9 }
+      ]
+    },
+    {
+      "id": "NA-2204",
+      "service": "Express international, 5 to 8 days",
+      "recipient": { "name": "Samira Haddad", "line1": "61 Pinecrest Drive", "city": "Westbrook", "region": "CT", "postcode": "06099", "country": "United States", "format": "us", "phone": "203-555-0138" },
+      "items": [
+        { "sku": "DT-MJD-500", "name": "Medjool dates, 500 g box", "qty": 2, "weight_g": 560, "value": 14, "hs": "0804.10", "origin": "الأردن" },
+        { "sku": "DB-NKH-350", "name": "Date molasses, 350 g jar", "qty": 1, "weight_g": 520, "value": 9, "hs": "1702.90", "origin": "الأردن" }
+      ]
+    }
+  ]
+}

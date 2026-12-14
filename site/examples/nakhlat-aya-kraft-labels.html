@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shipping labels · نخلة آية للتمور</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Special+Elite&amp;family=Courier+Prime:ital,wght@0,400;0,700;1,400&amp;display=swap">
+<style>
+@page{size:101.6mm 152.4mm;margin:0}
+:root{--pw:101.6mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#d6d6d0;display:flex;flex-direction:column;align-items:center;gap:28px;padding:32px 16px;min-height:100vh}
+.sheet{position:relative;flex:none;width:var(--pw);height:calc(var(--ph) - .3mm);background:#fff;overflow:hidden;display:grid;grid-template-columns:repeat(var(--cols),1fr);grid-template-rows:repeat(var(--rows),1fr);padding:var(--sp);box-shadow:0 1px 2px rgba(0,0,0,.1),0 14px 36px rgba(0,0,0,.16)}
+.cell{display:flex;align-items:center;justify-content:center;border:.2mm dashed #8c8c86;min-width:0;min-height:0}
+.sheet-single .cell{border:0}
+.label,.page{font-family:var(--body);color:var(--ink);font-size:calc(var(--k) * var(--scale, 1) * 10pt);overflow-wrap:anywhere;overflow:hidden}
+.label{position:relative;flex:none;width:var(--w);height:var(--h);display:flex;flex-direction:column;gap:calc(var(--k)*2.4mm);padding:calc(var(--k)*5mm);background:var(--paper,#fff)}
+.page{position:relative;flex:none;width:var(--w);height:calc(var(--h) - .3mm);display:flex;flex-direction:column;gap:calc(var(--k)*4.6mm);padding:calc(var(--k)*14mm) calc(var(--k)*14mm) calc(var(--k)*11mm);background:var(--paper,#fff);box-shadow:0 1px 2px rgba(0,0,0,.1),0 14px 36px rgba(0,0,0,.16)}
+.fit-box{flex:1 1 auto;min-height:0;overflow:hidden}
+.al{display:block}.al-name{font-weight:700}
+.tel{margin-top:.5em;font-size:.9em}
+.lb-top{flex:none;display:flex;justify-content:space-between;align-items:baseline;gap:.8em;padding-bottom:.5em;border-bottom:.35mm solid var(--line)}
+.lb-brand{font-family:var(--head);font-weight:700;font-size:1.15em;line-height:1.1}
+.lb-service{font-size:.78em;text-align:end;line-height:1.2}
+.lb-from{flex:none;font-size:.76em;line-height:1.3;color:var(--muted)}
+.lb-from .k{font-family:var(--head);font-weight:700;color:var(--ink);letter-spacing:.08em;text-transform:uppercase;margin-inline-end:.5em}
+.lb-to{padding:calc(var(--k)*3mm) calc(var(--k)*3.4mm);border:.5mm solid var(--ink)}
+.lb-h{font-family:var(--head);font-size:.95em;letter-spacing:.1em;text-transform:uppercase;margin-bottom:.5em}
+.lb-to .addr{font-size:1.65em;line-height:1.18;font-style:normal}
+.lb-to .al-name{font-size:1.1em}
+.lb-meta{flex:none;display:grid;grid-template-columns:repeat(3,1fr);border:.35mm solid var(--line)}
+.mc{padding:.45em .6em;min-width:0}.mc+.mc{border-inline-start:.35mm solid var(--line)}
+.mc-k{display:block;font-size:.6em;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.mc-v{display:block;font-size:.92em;font-weight:700;line-height:1.2}
+.lb-code{flex:none;text-align:center}
+.bc{display:block;width:100%;height:calc(var(--k)*18mm)}
+.lb-id{font-family:var(--mono);font-size:1.15em;letter-spacing:.18em;margin-top:.35em}
+.pg-head{flex:none;display:flex;justify-content:space-between;align-items:flex-end;gap:1.4em;padding-bottom:calc(var(--k)*3.2mm);border-bottom:.8mm solid var(--ink)}
+.pg-brand{font-size:.92em;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:.5em}
+.pg-title{font-family:var(--head);font-size:2.4em;line-height:1}
+.pg-code{flex:none;width:calc(var(--k)*58mm)}
+.pg-code .bc{height:calc(var(--k)*11mm)}
+.pg-code .lb-id{font-size:.85em;text-align:center}
+.pg-meta{flex:none;display:grid;grid-template-columns:repeat(4,1fr);gap:.8em;font-size:.92em}
+.pg-addr{flex:none;display:grid;grid-template-columns:1.35fr 1fr;gap:calc(var(--k)*9mm)}
+.ab-h{font-family:var(--head);font-size:.72em;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding-bottom:.35em;margin-bottom:.5em;border-bottom:.3mm solid var(--line)}
+.ab .addr{font-size:1.12em;line-height:1.35;font-style:normal}.ab-from .addr{font-size:.92em;color:var(--muted)}
+.tbl{width:100%;border-collapse:collapse;font-size:.95em}
+.tbl th{font-family:var(--head);font-size:.74em;letter-spacing:.1em;text-transform:uppercase;text-align:start;padding:.55em .6em;border-bottom:.5mm solid var(--ink)}
+.tbl td{padding:.55em .6em;vertical-align:top;border-bottom:.25mm solid var(--line)}
+.tbl .num{text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums}
+.tbl .sku{font-family:var(--mono);font-size:.92em;white-space:nowrap}
+.tbl .tot td{font-weight:700;border-bottom:0;border-top:.5mm solid var(--ink)}
+.chk{width:2.2em}.chk i{display:inline-block;width:1em;height:1em;border:.14em solid currentColor;vertical-align:-.15em}
+.pg-note{flex:none;padding:.35em .9em;border-inline-start:1mm solid var(--accent);font-size:.95em}
+.notice{flex:none;padding:.6em .9em;border:.4mm solid var(--ink);font-size:.9em;line-height:1.4}
+.pg-sum{flex:none;display:flex;justify-content:flex-end;gap:2.4em;font-weight:700}
+.pg-foot{flex:none;display:flex;justify-content:space-between;gap:1em;font-size:.8em;color:var(--muted);padding-top:.7em;border-top:.3mm solid var(--line)}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px}
+.preview .label{box-shadow:0 1px 2px rgba(0,0,0,.1),0 14px 36px rgba(0,0,0,.16)}
+.preview figcaption{font:500 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c;text-align:center}
+.preview figcaption span{color:#5f6368;font-weight:400}
+.previews{display:flex;flex-wrap:wrap;gap:40px;justify-content:center;align-items:flex-start}
+@media print{
+  html,body{width:var(--pw);margin:0;padding:0}
+  body{background:none;padding:0;display:block;min-height:0}
+  .sheet,.page{box-shadow:none;break-after:page;page-break-after:always}
+  .sheet:last-child,.page:last-child{break-after:auto;page-break-after:auto}
+}
+
+.theme-kraft{--ink:#2a1b10;--paper:#d6b787;--muted:#6a4d31;--line:#8c6b44;--accent:#b0301c;--head:"Special Elite","American Typewriter","Courier New",monospace;--body:"Courier Prime","Courier New","Hiragino Sans","Noto Naskh Arabic",monospace;--mono:"Courier Prime","Courier New",monospace}
+.theme-kraft.page{background:#e6d2ae}
+.theme-kraft .lb-top{border-bottom:calc(var(--k)*.5mm) dashed var(--ink)}
+.theme-kraft .lb-brand{font-size:1.2em;letter-spacing:.02em}
+.theme-kraft .lb-service{border:calc(var(--k)*.5mm) solid var(--accent);color:var(--accent);padding:.25em .6em;transform:rotate(-2.5deg);text-transform:uppercase;letter-spacing:.08em;font-weight:700}
+.theme-kraft .lb-to{border:calc(var(--k)*.6mm) solid var(--ink);background:rgba(255,246,226,.55);box-shadow:calc(var(--k)*1.2mm) calc(var(--k)*1.2mm) 0 rgba(42,27,16,.18)}
+.theme-kraft .lb-h{display:inline-block;color:var(--accent);border:calc(var(--k)*.5mm) solid var(--accent);padding:.1em .6em;transform:rotate(-2deg);font-size:1.05em}
+.theme-kraft .al-name{font-weight:700}
+.theme-kraft .lb-meta{border:calc(var(--k)*.4mm) dashed var(--ink)}
+.theme-kraft .mc+.mc{border-inline-start:calc(var(--k)*.4mm) dashed var(--ink)}
+.theme-kraft .lb-code{background:#f6ecd7;padding:.5em .6em .3em}
+.theme-kraft .pg-head{border-bottom:calc(var(--k)*.6mm) dashed var(--ink)}
+.theme-kraft .pg-title{color:var(--accent);transform:rotate(-1.5deg);transform-origin:left bottom;letter-spacing:.03em}
+.theme-kraft .pg-code{background:#f6ecd7;padding:.4em .6em .2em}
+.theme-kraft .ab-h{border-bottom:calc(var(--k)*.4mm) dashed var(--ink)}
+.theme-kraft .tbl th{border-bottom:calc(var(--k)*.5mm) dashed var(--ink)}
+.theme-kraft .tbl td{border-bottom:calc(var(--k)*.3mm) dotted var(--ink)}
+.theme-kraft .notice{border-style:dashed}
+.theme-kraft .pg-foot{border-top:calc(var(--k)*.4mm) dashed var(--ink)}
+
+</style>
+</head>
+<body>
+<div class="sheet sheet-single" style="--pw:101.6mm;--ph:152.4mm;--cols:1;--rows:1;--sp:0mm"><div class="cell"><section class="label theme-kraft" data-unit style="--w:101.6mm;--h:152.4mm;--k:1.0000">
+<header class="lb-top"><span class="lb-brand" dir="auto">نخلة آية للتمور</span><span class="lb-service" dir="auto">شحن سريع، من ٣ إلى ٥ أيام</span></header>
+<p class="lb-from"><span class="k">From</span><span dir="rtl">نخلة آية للتمور, شارع الواحة 18, مدينة الرمال 11099, الأردن</span></p>
+<div class="lb-to fit-box"><p class="lb-h">Ship to</p><address class="addr" dir="rtl"><span class="al al-name">ليلى الحمدان</span><span class="al al-line">شارع الياسمين 7، شقة 4</span><span class="al al-city">مدينة الورود 11098</span><span class="al al-country">الأردن</span></address><p class="tel" dir="ltr">+962 79 555 0141</p></div>
+<div class="lb-meta"><div class="mc"><span class="mc-k">Contents</span><span class="mc-v" dir="auto">1.40 kg</span></div><div class="mc"><span class="mc-k">Parcel</span><span class="mc-v" dir="auto">25 × 20 × 9 cm</span></div><div class="mc"><span class="mc-k">Items</span><span class="mc-v" dir="auto">3</span></div></div>
+<div class="lb-code"><svg class="bc" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 121 40" preserveAspectRatio="none" role="img" aria-label="Code 128 barcode" shape-rendering="crispEdges" fill="#000"><rect x="10" y="0" width="2" height="40"/><rect x="13" y="0" width="1" height="40"/><rect x="16" y="0" width="1" height="40"/><rect x="21" y="0" width="1" height="40"/><rect x="23" y="0" width="3" height="40"/><rect x="29" y="0" width="2" height="40"/><rect x="32" y="0" width="1" height="40"/><rect x="34" y="0" width="1" height="40"/><rect x="38" y="0" width="2" height="40"/><rect x="43" y="0" width="1" height="40"/><rect x="46" y="0" width="2" height="40"/><rect x="49" y="0" width="3" height="40"/><rect x="54" y="0" width="1" height="40"/><rect x="56" y="0" width="3" height="40"/><rect x="60" y="0" width="4" height="40"/><rect x="65" y="0" width="2" height="40"/><rect x="69" y="0" width="3" height="40"/><rect x="73" y="0" width="1" height="40"/><rect x="76" y="0" width="2" height="40"/><rect x="80" y="0" width="2" height="40"/><rect x="83" y="0" width="2" height="40"/><rect x="87" y="0" width="1" height="40"/><rect x="89" y="0" width="3" height="40"/><rect x="95" y="0" width="2" height="40"/><rect x="98" y="0" width="2" height="40"/><rect x="103" y="0" width="3" height="40"/><rect x="107" y="0" width="1" height="40"/><rect x="109" y="0" width="2" height="40"/></svg><p class="lb-id" dir="ltr">NA-2201</p></div>
+</section></div></div>
+<div class="sheet sheet-single" style="--pw:101.6mm;--ph:152.4mm;--cols:1;--rows:1;--sp:0mm"><div class="cell"><section class="label theme-kraft" data-unit style="--w:101.6mm;--h:152.4mm;--k:1.0000">
+<header class="lb-top"><span class="lb-brand" dir="auto">نخلة آية للتمور</span><span class="lb-service" dir="auto">شحن سريع، من ٣ إلى ٥ أيام</span></header>
+<p class="lb-from"><span class="k">From</span><span dir="rtl">نخلة آية للتمور, شارع الواحة 18, مدينة الرمال 11099, الأردن</span></p>
+<div class="lb-to fit-box"><p class="lb-h">Ship to</p><address class="addr" dir="rtl"><span class="al al-name">يوسف المنصور</span><span class="al al-line">مقهى الزيتون</span><span class="al al-line">ساحة النخيل 3</span><span class="al al-city">مدينة الرمال 11097</span><span class="al al-country">الأردن</span></address></div>
+<div class="lb-meta"><div class="mc"><span class="mc-k">Contents</span><span class="mc-v" dir="auto">4.48 kg</span></div><div class="mc"><span class="mc-k">Parcel</span><span class="mc-v" dir="auto">25 × 20 × 9 cm</span></div><div class="mc"><span class="mc-k">Items</span><span class="mc-v" dir="auto">8</span></div></div>
+<div class="lb-code"><svg class="bc" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 121 40" preserveAspectRatio="none" role="img" aria-label="Code 128 barcode" shape-rendering="crispEdges" fill="#000"><rect x="10" y="0" width="2" height="40"/><rect x="13" y="0" width="1" height="40"/><rect x="16" y="0" width="1" height="40"/><rect x="21" y="0" width="1" height="40"/><rect x="23" y="0" width="3" height="40"/><rect x="29" y="0" width="2" height="40"/><rect x="32" y="0" width="1" height="40"/><rect x="34" y="0" width="1" height="40"/><rect x="38" y="0" width="2" height="40"/><rect x="43" y="0" width="1" height="40"/><rect x="46" y="0" width="2" height="40"/><rect x="49" y="0" width="3" height="40"/><rect x="54" y="0" width="1" height="40"/><rect x="56" y="0" width="3" height="40"/><rect x="60" y="0" width="4" height="40"/><rect x="65" y="0" width="2" height="40"/><rect x="69" y="0" width="3" height="40"/><rect x="73" y="0" width="1" height="40"/><rect x="76" y="0" width="2" height="40"/><rect x="80" y="0" width="2" height="40"/><rect x="84" y="0" width="2" height="40"/><rect x="87" y="0" width="2" height="40"/><rect x="90" y="0" width="3" height="40"/><rect x="96" y="0" width="1" height="40"/><rect x="98" y="0" width="2" height="40"/><rect x="103" y="0" width="3" height="40"/><rect x="107" y="0" width="1" height="40"/><rect x="109" y="0" width="2" height="40"/></svg><p class="lb-id" dir="ltr">NA-2202</p></div>
+</section></div></div>
+<div class="sheet sheet-single" style="--pw:101.6mm;--ph:152.4mm;--cols:1;--rows:1;--sp:0mm"><div class="cell"><section class="label theme-kraft" data-unit style="--w:101.6mm;--h:152.4mm;--k:1.0000">
+<header class="lb-top"><span class="lb-brand" dir="auto">نخلة آية للتمور</span><span class="lb-service" dir="auto">شحن سريع، من ٣ إلى ٥ أيام</span></header>
+<p class="lb-from"><span class="k">From</span><span dir="rtl">نخلة آية للتمور, شارع الواحة 18, مدينة الرمال 11099, الأردن</span></p>
+<div class="lb-to fit-box"><p class="lb-h">Ship to</p><address class="addr" dir="rtl"><span class="al al-name">هدى الخطيب</span><span class="al al-line">طريق البساتين 52</span><span class="al al-line">الطابق الثاني</span><span class="al al-city">قرية الينابيع 11096</span><span class="al al-country">الأردن</span></address></div>
+<div class="lb-meta"><div class="mc"><span class="mc-k">Contents</span><span class="mc-v" dir="auto">1.88 kg</span></div><div class="mc"><span class="mc-k">Parcel</span><span class="mc-v" dir="auto">25 × 20 × 9 cm</span></div><div class="mc"><span class="mc-k">Items</span><span class="mc-v" dir="auto">5</span></div></div>
+<div class="lb-code"><svg class="bc" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 121 40" preserveAspectRatio="none" role="img" aria-label="Code 128 barcode" shape-rendering="crispEdges" fill="#000"><rect x="10" y="0" width="2" height="40"/><rect x="13" y="0" width="1" height="40"/><rect x="16" y="0" width="1" height="40"/><rect x="21" y="0" width="1" height="40"/><rect x="23" y="0" width="3" height="40"/><rect x="29" y="0" width="2" height="40"/><rect x="32" y="0" width="1" height="40"/><rect x="34" y="0" width="1" height="40"/><rect x="38" y="0" width="2" height="40"/><rect x="43" y="0" width="1" height="40"/><rect x="46" y="0" width="2" height="40"/><rect x="49" y="0" width="3" height="40"/><rect x="54" y="0" width="1" height="40"/><rect x="56" y="0" width="3" height="40"/><rect x="60" y="0" width="4" height="40"/><rect x="65" y="0" width="2" height="40"/><rect x="69" y="0" width="3" height="40"/><rect x="73" y="0" width="1" height="40"/><rect x="76" y="0" width="1" height="40"/><rect x="79" y="0" width="1" height="40"/><rect x="82" y="0" width="2" height="40"/><rect x="87" y="0" width="3" height="40"/><rect x="91" y="0" width="2" height="40"/><rect x="96" y="0" width="1" height="40"/><rect x="98" y="0" width="2" height="40"/><rect x="103" y="0" width="3" height="40"/><rect x="107" y="0" width="1" height="40"/><rect x="109" y="0" width="2" height="40"/></svg><p class="lb-id" dir="ltr">NA-2203</p></div>
+</section></div></div>
+<div class="sheet sheet-single" style="--pw:101.6mm;--ph:152.4mm;--cols:1;--rows:1;--sp:0mm"><div class="cell"><section class="label theme-kraft" data-unit style="--w:101.6mm;--h:152.4mm;--k:1.0000">
+<header class="lb-top"><span class="lb-brand" dir="auto">نخلة آية للتمور</span><span class="lb-service" dir="auto">Express international, 5 to 8 days</span></header>
+<p class="lb-from"><span class="k">From</span><span dir="rtl">نخلة آية للتمور, شارع الواحة 18, مدينة الرمال 11099, الأردن</span></p>
+<div class="lb-to fit-box"><p class="lb-h">Ship to</p><address class="addr" dir="ltr"><span class="al al-name">Samira Haddad</span><span class="al al-line">61 Pinecrest Drive</span><span class="al al-city">Westbrook, CT 06099</span><span class="al al-country">UNITED STATES</span></address><p class="tel" dir="ltr">203-555-0138</p></div>
+<div class="lb-meta"><div class="mc"><span class="mc-k">Contents</span><span class="mc-v" dir="auto">1.64 kg</span></div><div class="mc"><span class="mc-k">Parcel</span><span class="mc-v" dir="auto">25 × 20 × 9 cm</span></div><div class="mc"><span class="mc-k">Items</span><span class="mc-v" dir="auto">3</span></div></div>
+<div class="lb-code"><svg class="bc" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 121 40" preserveAspectRatio="none" role="img" aria-label="Code 128 barcode" shape-rendering="crispEdges" fill="#000"><rect x="10" y="0" width="2" height="40"/><rect x="13" y="0" width="1" height="40"/><rect x="16" y="0" width="1" height="40"/><rect x="21" y="0" width="1" height="40"/><rect x="23" y="0" width="3" height="40"/><rect x="29" y="0" width="2" height="40"/><rect x="32" y="0" width="1" height="40"/><rect x="34" y="0" width="1" height="40"/><rect x="38" y="0" width="2" height="40"/><rect x="43" y="0" width="1" height="40"/><rect x="46" y="0" width="2" height="40"/><rect x="49" y="0" width="3" height="40"/><rect x="54" y="0" width="1" height="40"/><rect x="56" y="0" width="3" height="40"/><rect x="60" y="0" width="4" height="40"/><rect x="65" y="0" width="2" height="40"/><rect x="69" y="0" width="3" height="40"/><rect x="73" y="0" width="1" height="40"/><rect x="76" y="0" width="1" height="40"/><rect x="79" y="0" width="1" height="40"/><rect x="83" y="0" width="2" height="40"/><rect x="87" y="0" width="1" height="40"/><rect x="89" y="0" width="1" height="40"/><rect x="94" y="0" width="2" height="40"/><rect x="98" y="0" width="2" height="40"/><rect x="103" y="0" width="3" height="40"/><rect x="107" y="0" width="1" height="40"/><rect x="109" y="0" width="2" height="40"/></svg><p class="lb-id" dir="ltr">NA-2204</p></div>
+</section></div></div>
+<script>(function(){function over(r){return r&&(r.scrollHeight>r.clientHeight+1||r.scrollWidth>r.clientWidth+1)}function fit(){var bad=0,min=1;document.querySelectorAll('[data-unit]').forEach(function(u){var r=u.querySelector('.fit-box');var s=1;u.style.setProperty('--scale','1');while(over(r)&&s>0.4){s=Math.round((s-0.03)*100)/100;u.style.setProperty('--scale',String(s));}u.setAttribute('data-scale',String(s));if(s<min)min=s;if(over(r))bad++;});document.documentElement.setAttribute('data-fit',bad?'overflow':'ok');document.documentElement.setAttribute('data-min-scale',String(min));}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>
